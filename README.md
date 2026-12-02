@@ -34,4 +34,4 @@ Ready to get started? Head over to the releases page to download the latest port
 👉 **[Download from Releases](../../releases)**
 
 Simply download the latest archive, extract it to your preferred location, and launch the application to start chatting with your local AI models instantly.
-                    
+                     
